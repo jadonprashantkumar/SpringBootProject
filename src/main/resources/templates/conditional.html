@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"
+      xmlns:th="http://www.thymeLeaf.org"
+>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Conditional Statement</title>
+</head>
+<body>
+    <h2> learn Conditional Statement in ThymeLeaf </h2>
+    <h1>Status of the task : <span th:style="${isCondition} ? 'color:green':'color:red' "
+            th:text="${isCondition} ? 'Open':'False'"></span></h1>
+
+<!--    if work when condition is true-->
+<!--    unless work when condition is false-->
+
+    <h1 th:if="${gender}=='M'" style="color:green ">Gender of the user is Male </h1>
+    <h1 th:unless="${gender}=='M'" style="color:red" >Gender of the user is Female </h1>
+
+
+<!--  switch case-->
+
+    <div th:switch="${#lists.size(list1)}">
+        <h1 th:case="'0'"> item has 0 Element</h1>
+        <h1 th:case="'1'"> item has 1 Element </h1>
+        <h1 th:case="*"> item has more Element </h1>
+    </div>
+
+</body>
+</html>

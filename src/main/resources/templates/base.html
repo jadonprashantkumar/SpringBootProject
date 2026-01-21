@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeLeaf.org"
+      th:fragment="layout(context)">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>this is base page</title>
+
+<!--    for import css file in thymeleaf-->
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+        <h2> this is header</h2>
+
+        <h3> this is base page</h3>
+
+        <div th:replace="${context}"></div>
+
+        <h2>this is footer </h2>
+
+</body>
+</html>

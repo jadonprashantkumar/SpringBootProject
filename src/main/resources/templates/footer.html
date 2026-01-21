@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://thymeLeaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Footer in  fragment</title>
+</head>
+<body>
+
+<h1> upper side of fragment page</h1>
+
+<footer tag="fragmentTag" th:fragment="footer1(item,subitems)">
+
+    <div class="container"></div>
+    <h1 th:text="${item}"></h1>
+    <h1 th:text="${subitems}"></h1>
+    <h2> Footer for fragments</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus adipisci aspernatur, consectetur deserunt
+        dolore eaque eius iure perspiciatis quod similique, sit vel! Eligendi suscipit, totam. Amet dolores error esse
+        numquam sit velit voluptas voluptate! Architecto beatae consectetur eaque facere, fugiat illum ipsam maiores
+        minus numquam obcaecati officiis, quaerat reiciendis, tempore tenetur veritatis. Animi blanditiis commodi ex
+        fugiat impedit ipsam iure minima neque nesciunt odio, optio pariatur perferendis, praesentium recusandae
+        repudiandae sapiente, totam vero! Ad ducimus error facere molestiae odit, saepe sed sequi! Eaque facere
+        inventore praesentium sapiente voluptatum? Animi assumenda dolore ea ex, facere illo nam quas quibusdam totam
+        voluptatem!</p>
+    </div>
+
+</footer>
+</body>
+</html>

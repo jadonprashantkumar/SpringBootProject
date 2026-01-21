@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"
+      xmlns:th="http://www.thymeLeaf.org"
+
+>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>fragment as a service</title>
+</head>
+<body>
+
+    <h1 style="color:red">Learn fragments in thymeleaf</h1>
+
+<!--    // if you want to show data from service page to footer page-->
+<!--    <footer tag="hostTag" th:replace="footer::footer1('My name is prashant',' hello')">-->
+
+<!--    // if you want input from controller page-->
+    <footer tag="hostTag" th:replace="footer::footer1(${item},${subitem})">
+
+
+    </footer>
+
+
+</body>
+</html>
